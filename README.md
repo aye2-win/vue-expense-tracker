@@ -1,5 +1,66 @@
-# Vue 3 + Vite
+# Vue Expense Tracker App
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+A simple and clean expense tracking app built using Vue 3.
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+## Overview
+
+This app helps users track income and expenses in real time.
+
+It calculates total balance, income, and expenses automatically and displays them with a simple chart and transaction list.
+
+Works smoothly on both **mobile** and **desktop** screens.
+
+## Features
+
+- Add income and expense transactions
+- Real-time balance calculation
+- Income and expense summary
+- Visual pie chart for financial overview
+- Transaction list display
+- Clean and minimal UI
+- Fully reactive state management with composables
+
+## Built With
+
+- Vue 3
+- Vite
+- Tailwind CSS
+- Chart.js
+- JavaScript
+
+## Project Structure
+
+- AddTransaction → input new transactions
+- TransactionList → display all transactions
+- Balance → shows total, income, and expense
+- Chart → visual pie chart
+- useTransactions → state management logic
+
+## Getting Started
+
+### Clone the repository
+
+```bash
+   git clone https://github.com/aye2-win/vue-expense-tracker.git
+```
+
+Go to the project directory
+
+```bash
+  cd vue-expense-tracker
+```
+
+Install dependencies
+
+```bash
+  npm install
+```
+
+Run the app
+
+```bash
+  npm run dev
+```
+
+**Hope you enjoy this project✨**
+
