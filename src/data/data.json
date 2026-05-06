@@ -1,0 +1,12 @@
+[
+  { "id": 1, "text": "Monthly Salary", "amount": 2000, "type": "income" },
+  { "id": 2, "text": "Logo Design Project", "amount": 400, "type": "income" },
+  { "id": 3, "text": "Lunch at Cafe", "amount": 40, "type": "expense" },
+  { "id": 4, "text": "Apartment Rent", "amount": 400, "type": "expense" },
+  { "id": 5, "text": "Electric Bill", "amount": 100, "type": "expense" },
+  { "id": 6, "text": "WiFi Subscription", "amount": 15, "type": "expense" },
+  { "id": 7, "text": "Taxi Ride", "amount": 25, "type": "expense" },
+  { "id": 8, "text": "Clothes Shopping", "amount": 60, "type": "expense" },
+  { "id": 9, "text": "Cinema Ticket", "amount": 20, "type": "expense" },
+  { "id": 10, "text": "Performance Bonus", "amount": 100, "type": "income" }
+]
