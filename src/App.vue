@@ -7,6 +7,19 @@
         Expense Tracker
       </h1>
 
+      <!-- chart + balance -->
+      <div class="md:col-span-2 space-y-2">
+        <Chart
+          :income="income"
+          :expense="expense"
+        />
+        <Balance
+          :total="total"
+          :income="income"
+          :expense="expense"
+        />
+      </div>
+
       <!-- transaction list -->
       <TransactionList
         :transactions="transactions"
@@ -18,7 +31,11 @@
 
 <script setup>
 import TransactionList from './components/TransactionList.vue'
+import Chart from './components/Chart.vue';
+import Balance from './components/Balance.vue';
 import { useTransactions } from './composables/useTransactions'
 
-const { transactions } = useTransactions()
+const { 
+  transactions, income, expense, total 
+  } = useTransactions()
 </script>
